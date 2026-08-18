@@ -10,7 +10,7 @@
 ### 🔭 What I'm Currently Working On
 - 🌐 Developing modern, responsive web experiences using **Wix and WordPress**.
 - ⚡ Solving algorithmic and object-oriented problems in **C++** and **Python**.
-- 🛠️ Working on hardware/software integration and simulation projects with **Proteus** & **Multisim**.
+- 🛠️ Working on hardware/software integration and simulation projects with **Multisim**.
 
 ---
 
